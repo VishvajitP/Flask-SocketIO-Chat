@@ -1,4 +1,5 @@
 #!/bin/env python
+import utils.session
 from app import create_app, socketio
 
 app = create_app(debug=True)
